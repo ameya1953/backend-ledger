@@ -214,7 +214,20 @@ No tests are present. `npm test` is a placeholder that exits with an error (`Err
 
 ## Deployment
 
-Not deployed. For a future deployment, provision a transaction-capable MongoDB deployment, configure the environment variables securely, run `npm install`, and start with `npm start` behind an HTTPS-capable reverse proxy. Configure the service process manager and health monitoring for the target platform; this repository does not include deployment manifests or platform-specific configuration.
+The application is deployed on Render: [https://backend-ledger-togb.onrender.com](https://backend-ledger-togb.onrender.com).
+
+Current Render settings:
+
+| Setting | Value |
+|---|---|
+| Source | `ameya1953/backend-ledger` |
+| Branch | `main` |
+| Root directory | Repository root (not explicitly set) |
+| Build command | `npm install` |
+| Start command | `npm start` (the project start script; the supplied settings did not show the configured Render value) |
+| Auto-deploy | Off |
+
+For redeployments, configure the required environment variables in Render and use a transaction-capable MongoDB deployment. Since auto-deploy is off, code changes require a manual deploy from Render.
 
 ## Security notes and best practices
 
@@ -256,3 +269,6 @@ Author: `Ameya Yogesh Patil`
 - The initial-funds endpoint appears intended to transfer from a system account associated with the authenticated system user; the controller currently queries an account by that user's ID.
 - Response examples use placeholder IDs and values and summarize the shapes returned by the controllers.
 - No `.gitignore`, README, test suite, or license text was present in the visible project files.
+
+
+
