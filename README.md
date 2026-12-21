@@ -245,10 +245,10 @@ Open an issue or submit a pull request with a focused change and a clear descrip
 
 `package.json` declares ISC. Confirm the intended license before redistributing; no `LICENSE` file is present.
 
-## Author / contact
+## Author
 
-Author: `<author name>`  
-Contact: `<email or project link>`
+Author: `Ameya Yogesh Patil`  
+
 
 ## Notes / Assumptions
 
